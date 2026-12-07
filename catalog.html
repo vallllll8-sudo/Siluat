@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог — Силуэт</title>
+
+    <link rel="stylesheet" href="css/base.css?v=11" />
+    <link rel="stylesheet" href="css/footer.css?v=4" />
+    <link rel="stylesheet" href="css/catalog.css?v=8" />
+
+    
+  </head>
+  <body>
+    <div id="header"></div>
+
+    <main class="catalog-page">
+      <!-- ЗАГОЛОВОК -->
+      <h1 class="page-title">
+        <span class="only-desktop">Каталог товаров</span>
+        <span class="only-mobile">Каталог</span>
+      </h1>
+
+      <div class="container">
+        <!-- КАТЕГОРИИ НА ТЕЛЕФОНЕ -->
+        <div class="mobile-tools">
+          <button class="chip is-on" type="button" data-cat-chip="">Все</button>
+          <button class="chip" type="button" data-cat-chip="outer">
+            Верхняя одежда
+          </button>
+          <button class="chip" type="button" data-cat-chip="knit">
+            Трикотаж
+          </button>
+        </div>
+
+        <div class="catalog">
+          <!-- ФИЛЬТРЫ -->
+          <aside class="filters" id="filters" aria-labelledby="filters-title">
+            <div class="filter-heading">
+              <h2 id="filters-title">Фильтры</h2>
+              <button class="only-mobile" type="button" data-close aria-label="Закрыть фильтры">×</button>
+            </div>
+
+            <!-- Категории -->
+            <div class="filter-block">
+              <p>Категории</p>
+              <label class="check"
+                ><input type="checkbox" data-filter-cat value="outer" /> Верхняя
+                одежда</label
+              >
+              <label class="check"
+                ><input type="checkbox" data-filter-cat value="knit" />
+                Трикотаж</label
+              >
+              <label class="check"
+                ><input type="checkbox" data-filter-cat value="dresses" />
+                Платья и юбки</label
+              >
+              <label class="check"
+                ><input type="checkbox" data-filter-cat value="shirts" />
+                Рубашки</label
+              >
+              <label class="check"
+                ><input type="checkbox" data-filter-cat value="pants" />
+                Брюки</label
+              >
+              <label class="check"
+                ><input type="checkbox" data-filter-cat value="shoes" />
+                Обувь</label
+              >
+              <label class="check"><input type="checkbox" data-filter-cat value="accessories" /> Аксессуары</label>
+            </div>
+
+            <!-- Размер -->
+            <div class="filter-block">
+              <p>Размер</p>
+              <div class="chip-row">
+                <button class="mini-chip" type="button" data-filter-size="XS">
+                  XS
+                </button>
+                <button class="mini-chip" type="button" data-filter-size="S">
+                  S
+                </button>
+                <button class="mini-chip" type="button" data-filter-size="M">
+                  M
+                </button>
+                <button class="mini-chip" type="button" data-filter-size="L">
+                  L
+                </button>
+                <button class="mini-chip" type="button" data-filter-size="XL">
+                  XL
+                </button>
+                <button class="mini-chip" type="button" data-filter-size="36">
+                  36
+                </button>
+                <button class="mini-chip" type="button" data-filter-size="37">
+                  37
+                </button>
+                <button class="mini-chip" type="button" data-filter-size="38">
+                  38
+                </button>
+                <button class="mini-chip" type="button" data-filter-size="39">
+                  39
+                </button>
+                <button class="mini-chip" type="button" data-filter-size="40">
+                  40
+                </button>
+              </div>
+            </div>
+
+            <!-- Цвет -->
+            <div class="filter-block">
+              <p>Цвет</p>
+              <div class="swatches">
+                <button
+                  class="dot"
+                  style="background: #4b5b8a"
+                  type="button"
+                  data-filter-color="navy"
+                  aria-label="Синий"
+                ></button>
+                <button
+                  class="dot"
+                  style="background: #811e37"
+                  type="button"
+                  data-filter-color="wine"
+                  aria-label="Бордовый"
+                ></button>
+                <button
+                  class="dot"
+                  style="background: #e3c1af"
+                  type="button"
+                  data-filter-color="sand"
+                  aria-label="Бежевый"
+                ></button>
+                <button
+                  class="dot"
+                  style="background: #e8dfcb"
+                  type="button"
+                  data-filter-color="white"
+                  aria-label="Молочный"
+                ></button>
+                <button
+                  class="dot"
+                  style="background: #644333"
+                  type="button"
+                  data-filter-color="brown"
+                  aria-label="Коричневый"
+                ></button>
+              </div>
+            </div>
+
+            <!-- Цена -->
+            <div class="filter-block">
+              <p>Цена</p>
+              <div class="price-row">
+                <input
+                  class="field"
+                  type="number"
+                  placeholder="от"
+                  min="0"
+                  data-price-min
+                />
+                <input
+                  class="field"
+                  type="number"
+                  placeholder="до"
+                  min="0"
+                  data-price-max
+                />
+              </div>
+            </div>
+
+            <!-- Сезон -->
+            <div class="filter-block">
+              <p>Сезон</p>
+              <div class="chip-row">
+                <button
+                  class="mini-chip"
+                  type="button"
+                  data-filter-season="Весна"
+                >
+                  Весна
+                </button>
+                <button
+                  class="mini-chip"
+                  type="button"
+                  data-filter-season="Лето"
+                >
+                  Лето
+                </button>
+                <button
+                  class="mini-chip"
+                  type="button"
+                  data-filter-season="Осень"
+                >
+                  Осень
+                </button>
+                <button
+                  class="mini-chip"
+                  type="button"
+                  data-filter-season="Зима"
+                >
+                  Зима
+                </button>
+              </div>
+            </div>
+
+            <!-- Стиль -->
+            <div class="filter-block">
+              <p>Стиль</p>
+              <select class="field" data-filter-style>
+                <option value="">Любой</option>
+                <option>Повседневный</option>
+                <option>Деловой</option>
+                <option>Вечерний</option>
+              </select>
+            </div>
+
+            <button class="chip" type="button" data-reset-filters>
+              Сбросить фильтры
+            </button>
+            <button class="btn btn--block only-mobile" type="button" data-close>
+              Показать товары
+            </button>
+          </aside>
+
+          <!-- ПРАВАЯ ЧАСТЬ КАТАЛОГА -->
+          <div class="catalog-content">
+            <div class="catalog-top">
+              <p data-found role="status"></p>
+              <button class="chip only-mobile" type="button" data-filters-open>
+                Фильтры
+              </button>
+
+              <label>
+                <span class="sr">Сортировка</span>
+                <select class="field" data-sort>
+                  <option value="popular">По популярности</option>
+                  <option value="price-asc">Сначала дешевле</option>
+                  <option value="price-desc">Сначала дороже</option>
+                  <option value="name">По названию</option>
+                </select>
+              </label>
+            </div>
+
+            <p class="empty" data-catalog-empty hidden></p>
+
+            <!-- КАРТОЧКИ ТОВАРОВ -->
+            <div class="pgrid" id="catalog-products" data-grid></div>
+            <button class="btn catalog-more" type="button" data-catalog-more aria-controls="catalog-products" hidden>
+              Показать ещё
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="footer"></div>
+
+    <div class="overlay" data-overlay data-close></div>
+    <div
+      class="modal"
+      data-modal="search"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="search-title"
+    >
+      <div class="modal__head">
+        <h2 id="search-title">Поиск</h2>
+        <button class="icon-btn" type="button" data-close aria-label="Закрыть">
+          <span class="icon" aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="modal__body">
+        <input
+          class="field"
+          type="search"
+          data-search-input
+          placeholder="Название или категория"
+          aria-label="Название или категория"
+        />
+        <div class="search-list" data-search-list></div>
+      </div>
+    </div>
+    <div
+      class="modal"
+      data-modal="city"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="city-title"
+    >
+      <div class="modal__head">
+        <h2 id="city-title">Город</h2>
+        <button class="icon-btn" type="button" data-close aria-label="Закрыть">
+          <span class="icon" aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="modal__body city-list">
+        <button type="button" data-city="Москва">Москва</button>
+        <button type="button" data-city="Санкт-Петербург">
+          Санкт-Петербург
+        </button>
+        <button type="button" data-city="Казань">Казань</button>
+        <button type="button" data-city="Екатеринбург">Екатеринбург</button>
+        <button type="button" data-city="Новосибирск">Новосибирск</button>
+      </div>
+    </div>
+    <div class="toast" data-toast role="status"></div>
+    <script type="module" src="js/main.js?v=33"></script>
+  </body>
+  <script src="js/header.js?v=4" defer></script>
+  <script src="js/footer.js?v=1" defer></script>
+</html>

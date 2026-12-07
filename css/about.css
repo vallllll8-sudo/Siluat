@@ -1,0 +1,283 @@
+.about-page h1 {
+  margin: 0 0 15px;
+  font-size: clamp(30px, 3.2vw, 44px);
+}
+
+.about-page .about-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin: 30px 0;
+}
+
+.about-page .about-hero__copy {
+  padding: 20px 0;
+}
+
+.about-page p {
+  line-height: 1.7;
+}
+
+.about-page .about-hero .frame img {
+  height: 400px;
+}
+
+.perks {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  padding: 0;
+  margin: 30px 0 50px;
+}
+
+.perks li {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+  background: #dde2eb;
+  padding: 20px 10px;
+  border-radius: 10px;
+}
+
+.perks li span {
+  font-size: 13px;
+}
+
+.mission {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+  margin: 30px 0 55px;
+}
+
+.brand-photo img {
+  width: 100%;
+  max-height: 460px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.stats li {
+  display: grid;
+  gap: 5px;
+}
+
+.stats strong {
+  font-size: 22px;
+}
+
+@media (max-width: 980px) {
+  .about-page .about-hero,
+  .about-page .mission,
+  .about-page .perks {
+    display: none;
+
+  }
+
+  .about-page .reasons {
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 15px;
+    margin: 18px 0 35px;
+
+  }
+
+  .about-page .reasons li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    background: #dde2eb;
+    border-radius: 10px;
+
+  }
+
+  .reason-ico {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+
+  }
+
+  .about-page .only-mobile .frame img {
+    max-height: 330px;
+
+  }
+
+  .about-page .page-title {
+    font-size: 36px;
+
+  }
+}
+
+.about-page h1 {
+  font-size: clamp(31px, 3.95vw, 65px); line-height: 1.15; margin: 0 0 12px;
+}
+
+body:has(.about-page) {
+  background: var(--surface);
+}
+
+.about-page .about-hero {
+  margin-block: 20px clamp(35px, 6vw, 88px);
+  gap: clamp(22px, 4vw, 65px);
+}
+
+.about-page .about-hero__copy {
+  text-align: center;
+}
+
+.about-page .about-hero__copy p {
+  font-size: clamp(16px, 1.6vw, 24px);
+  line-height: 1.4;
+}
+
+.about-page .about-hero__copy .btn {
+  width: min(70%, 470px);
+}
+
+.about-page .frame,
+.brand-photo img {
+  border-radius: var(--radius-content);
+}
+
+.about-page .about-hero .frame img {
+  height: auto;
+  aspect-ratio: 1.85;
+  object-fit: cover;
+}
+
+.about-page .perks {
+  gap: 0;
+}
+
+.about-page .perks li {
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 8px;
+}
+
+.about-page .perks li + li {
+  border-left: 1px solid var(--ink);
+}
+
+.about-page .mission {
+  grid-template-columns: minmax(0, 0.6fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(24px, 3vw, 56px);
+}
+
+.about-page .brand-photo img {
+  aspect-ratio: 1.14;
+  max-height: none;
+  object-fit: cover;
+}
+
+.about-page .mission h2,
+.mission-mini h2 {
+  font-size: clamp(26px, 3.65vw, 59px);
+  margin: 0 0 12px;
+}
+
+.about-page .mission p {
+  font-size: clamp(16px, 1.6vw, 24px);
+  line-height: 1.4;
+}
+
+.about-page .perks li strong {
+  font-size: clamp(16px, 1.55vw, 23px);
+}
+
+.about-page .perks li span {
+  font-size: clamp(13px, 1.25vw, 18px);
+}
+
+.about-page .stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.about-page .stats li {
+  padding: clamp(14px, 1.65vw, 26px) 8px;
+  border-radius: var(--radius-content);
+  text-align: center;
+  background: var(--bg);
+  box-shadow: 0 3px 5px #25345b45;
+}
+
+@media (max-width: 980px) {
+  body:has(.about-page) {
+    background: var(--bg);
+  }
+
+  .about-page .crumbs {
+    display: none;
+  }
+
+  .about-page .only-mobile .frame img {
+    width: 100%;
+    aspect-ratio: 1.32;
+    max-height: none;
+    object-fit: cover;
+  }
+
+  .about-page .about-intro {
+    font-size: clamp(16px, 4.7vw, 23px);
+    line-height: 1.4;
+  }
+
+  .about-page .align-left {
+    padding-top: 12px;
+    text-align: left;
+  }
+
+  .about-page .reasons li {
+    background: transparent;
+    font-size: clamp(15px, 4vw, 21px);
+    padding: 4px 0;
+  }
+
+  .about-page .reasons .reason-ico {
+    flex: 0 0 41px;
+  }
+
+  .about-page .reasons .icon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .mission-mini {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .mission-mini .brand-photo img {
+    aspect-ratio: 3 / 4;
+  }
+
+  .mission-mini > div:last-child {
+    text-align: right;
+  }
+
+  .about-page .mission-mini p {
+    line-height: 1.45;
+  }
+}

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Покупателям — Силуэт</title>
+    <link rel="stylesheet" href="css/base.css?v=11" />
+    <link rel="stylesheet" href="css/footer.css?v=4" />
+    <link rel="stylesheet" href="css/info.css?v=4" />
+  </head>
+  <body>
+    <div id="header"></div>
+    <main class="container info">
+      <p class="crumbs"><a href="index.html">Главная</a> / Покупателям</p>
+      <h1>Покупателям</h1>
+      <section id="delivery">
+        <h2>Доставка</h2>
+        <p>
+          Отправляем заказы по всей России. По городу — 1–3 дня, в другие
+          регионы — 3–7 дней. Стоимость рассчитывается при оформлении и зависит
+          от города.
+        </p>
+      </section>
+      <section id="returns">
+        <h2>Возврат</h2>
+        <p>
+          Вещь можно вернуть в течение 14 дней, если сохранены бирки и товарный
+          вид. Напишите в поддержку, и мы подскажем, как отправить возврат.
+        </p>
+      </section>
+      <section id="payment">
+        <h2>Оплата</h2>
+        <p>
+          На сайте можно оформить заявку, а оплату менеджер подтвердит при
+          звонке. Доступны карта и оплата при получении в пункте выдачи.
+        </p>
+      </section>
+      <section id="sizes">
+        <h2>Размерная сетка</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Размер</th>
+                <th>Грудь, см</th>
+                <th>Талия, см</th>
+                <th>Бёдра, см</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>XS</td>
+                <td>80–84</td>
+                <td>60–64</td>
+                <td>86–90</td>
+              </tr>
+              <tr>
+                <td>S</td>
+                <td>84–88</td>
+                <td>64–68</td>
+                <td>90–94</td>
+              </tr>
+              <tr>
+                <td>M</td>
+                <td>88–92</td>
+                <td>68–72</td>
+                <td>94–98</td>
+              </tr>
+              <tr>
+                <td>L</td>
+                <td>92–96</td>
+                <td>72–76</td>
+                <td>98–102</td>
+              </tr>
+              <tr>
+                <td>XL</td>
+                <td>96–102</td>
+                <td>76–82</td>
+                <td>102–108</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section id="contacts">
+        <h2>Контакты</h2>
+        <p>
+          Почта: hello@siluet.shop<br />Телефон: +7 495 000-00-00<br />Ежедневно
+          с 10:00 до 20:00 по московскому времени.
+        </p>
+      </section>
+      <section id="jobs">
+        <h2>Вакансии</h2>
+        <p>
+          Ищем стилиста в поддержку и менеджера по работе с клиентами. Короткое
+          письмо о себе можно отправить на hello@siluet.shop.
+        </p>
+      </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <div class="overlay" data-overlay data-close></div>
+    <div
+      class="modal"
+      data-modal="search"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="search-title"
+    >
+      <div class="modal__head">
+        <h2 id="search-title">Поиск</h2>
+        <button class="icon-btn" type="button" data-close aria-label="Закрыть">
+          <span class="icon" aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="modal__body">
+        <input
+          class="field"
+          type="search"
+          data-search-input
+          placeholder="Название или категория"
+          aria-label="Название или категория"
+        />
+        <div class="search-list" data-search-list></div>
+      </div>
+    </div>
+    <div
+      class="modal"
+      data-modal="city"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="city-title"
+    >
+      <div class="modal__head">
+        <h2 id="city-title">Город</h2>
+        <button class="icon-btn" type="button" data-close aria-label="Закрыть">
+          <span class="icon" aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="modal__body city-list">
+        <button type="button" data-city="Москва">Москва</button>
+        <button type="button" data-city="Санкт-Петербург">
+          Санкт-Петербург
+        </button>
+        <button type="button" data-city="Казань">Казань</button>
+        <button type="button" data-city="Екатеринбург">Екатеринбург</button>
+        <button type="button" data-city="Новосибирск">Новосибирск</button>
+      </div>
+    </div>
+    <div class="toast" data-toast role="status"></div>
+    <script type="module" src="js/main.js?v=33"></script>
+    <script src="js/header.js?v=4" defer></script>
+    <script src="js/footer.js?v=1" defer></script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<header class="header">
+  <div class="container header__inner">
+    <!-- Мобильное меню -->
+    <button class="burger" type="button" data-menu-open aria-expanded="false" aria-controls="main-nav" aria-label="Меню">
+      <span class="burger-symbol" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+
+    <!-- Логотип -->
+    <a class="logo" href="index.html">
+      <img src="images/Glavnaya/logo_svg_black.svg" alt="Силуэт" />
+    </a>
+
+    <!-- Навигация -->
+    <nav class="nav" id="main-nav" aria-label="Основное меню">
+      <button class="nav-link" type="button" data-city-open>
+        <span data-city-label>Город</span>
+      </button>
+      <a class="nav-link" href="catalog.html">Каталог</a>
+      <a class="nav-link" href="about.html">О нас</a>
+      <a class="nav-link" href="constructor.html">Конструктор</a>
+    </nav>
+
+    <!-- Иконки -->
+    <div class="tools">
+      <button
+        class="icon-btn"
+        type="button"
+        data-search-open
+        aria-label="Поиск"
+      >
+        <img class="icon" src="images/icons/header/search.svg" alt="" />
+      </button>
+
+      <span class="tool-icon" aria-hidden="true">
+        <img class="icon" src="images/icons/header/liked.svg" alt="" />
+      </span>
+
+      <span class="tool-icon" aria-hidden="true">
+        <img class="icon" src="images/icons/header/people.svg" alt="" />
+      </span>
+
+      <span class="tool-icon" aria-hidden="true">
+        <img class="icon" src="images/icons/header/basket.svg" alt="" />
+      </span>
+    </div>
+  </div>
+</header>

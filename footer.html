@@ -1,0 +1,57 @@
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a class="footer__logo" href="index.html"
+        ><img src="images/Glavnaya/logo_svg_white.svg" alt="Силуэт"
+      /></a>
+      <p>Интернет-магазин одежды</p>
+    </div>
+    <div class="acc">
+      <button class="acc__btn" type="button" aria-controls="footer-catalog">Каталог</button>
+      <div class="acc__panel" id="footer-catalog">
+        <a href="catalog.html?cat=outer">Верхняя одежда</a>
+        <a href="catalog.html?cat=knit">Трикотаж</a>
+        <a href="catalog.html?cat=dresses">Платья</a>
+        <a href="catalog.html?cat=shirts">Рубашки</a>
+        <a href="catalog.html?cat=accessories">Аксессуары</a>
+        <a href="catalog.html?cat=pants">Брюки</a>
+      </div>
+    </div>
+    <div class="acc">
+      <button class="acc__btn" type="button" aria-controls="footer-customers">Покупателям</button>
+      <div class="acc__panel" id="footer-customers">
+        <a href="info.html#delivery">Доставка</a>
+        <a href="info.html#returns">Возврат</a>
+        <a href="info.html#payment">Оплата</a>
+        <a href="info.html#sizes">Размерная сетка</a>
+      </div>
+    </div>
+    <div class="acc">
+      <button class="acc__btn" type="button" aria-controls="footer-about">О нас</button>
+      <div class="acc__panel" id="footer-about">
+        <a href="about.html">О бренде</a>
+        <a href="info.html#contacts">Контакты</a>
+        <a href="product.html#reviews">Отзывы</a>
+        <a href="info.html#jobs">Вакансии</a>
+      </div>
+    </div>
+    <form class="news" data-news>
+      <label for="news-email">Подпишитесь на новости</label>
+      <div class="news__row">
+        <input
+          id="news-email"
+          type="email"
+          name="email"
+          required
+          autocomplete="email"
+          placeholder="Ваш e-mail"
+          aria-label="Электронная почта"
+        />
+        <button type="submit" aria-label="Подписаться">
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+      <p class="news__ok" hidden>Подписка на новости пока недоступна.</p>
+    </form>
+  </div>
+</footer>

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Пальто прямого кроя — Силуэт</title>
+    <link rel="stylesheet" href="css/base.css?v=11" />
+    <link rel="stylesheet" href="css/footer.css?v=4" />
+    <link rel="stylesheet" href="css/product.css?v=7" />
+  </head>
+  <body>
+    <div id="header"></div>
+
+    <main class="container" data-product-page>
+      <p class="crumbs">
+        <a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> /
+        <span data-product-crumb>Пальто прямого кроя</span>
+      </p>
+      <section class="product">
+        <div class="thumbs" aria-label="Миниатюры">
+          <button type="button" class="is-on" data-thumb="images/product_card/first_product_type.webp">
+            <img src="images/product_card/first_product_type.webp" alt="" />
+          </button>
+          <button type="button" data-thumb="images/product_card/third_product_type.webp">
+            <img src="images/product_card/third_product_type.webp" alt="" />
+          </button>
+          <button type="button" data-thumb="images/product_card/fifth_product_type.webp">
+            <img src="images/product_card/fifth_product_type.webp" alt="" />
+          </button>
+          <button type="button" data-thumb="images/product_card/second_product_type.webp">
+            <img src="images/product_card/second_product_type.webp" alt="" />
+          </button>
+        </div>
+        <div class="gallery" data-gallery>
+          <img
+            data-main-image
+            src="images/product_card/first_product_type.webp"
+            alt="Пальто прямого кроя, цвет чернильный"
+          />
+          <button
+            class="gallery__nav gallery__nav--prev"
+            type="button"
+            data-prev
+            aria-label="Предыдущее фото"
+          >
+            <span class="icon" aria-hidden="true">‹</span>
+          </button>
+          <button
+            class="gallery__nav gallery__nav--next"
+            type="button"
+            data-next
+            aria-label="Следующее фото"
+          >
+            <span class="icon" aria-hidden="true">›</span>
+          </button>
+        </div>
+        <div class="pinfo">
+          <h1 data-product-title>Пальто прямого кроя</h1>
+          <p class="price" data-product-price>12 990 ₽</p>
+          <p class="rating">
+            <span class="icon" aria-hidden="true">★</span> 4.8
+            (128 отзывов)
+          </p>
+          <p class="option-label">Цвет: <span data-color-name>Чернильный</span></p>
+          <div class="swatches">
+            <button
+              class="dot dot--navy is-on"
+              type="button"
+              data-color="Чернильный"
+              aria-label="Чернильный"
+            ></button>
+            <button
+              class="dot dot--pink"
+              type="button"
+              data-color="Пудровый"
+              aria-label="Пудровый"
+            ></button>
+            <button
+              class="dot dot--sand"
+              type="button"
+              data-color="Песочный"
+              aria-label="Песочный"
+            ></button>
+          </div>
+          <p class="photo-note" data-photo-color hidden></p>
+          <p class="option-label">Размер</p>
+          <div class="sizes">
+            <button class="size" type="button" data-size="XS">XS</button>
+            <button class="size" type="button" data-size="S">S</button>
+            <button class="size is-on" type="button" data-size="M">M</button>
+            <button class="size" type="button" data-size="L">L</button>
+            <button class="size" type="button" data-size="XL">XL</button>
+          </div>
+          <p class="stock"><i></i> В наличии</p>
+          <div class="buy">
+            <button type="button" class="btn" disabled>в корзину</button>
+            <button type="button" class="btn btn--pink" disabled>
+              избранное
+              <img class="icon" src="images/icons/header/liked.svg" alt="" />
+            </button>
+          </div>
+        </div>
+      </section>
+      <div class="tabs" role="tablist" id="reviews">
+        <button class="tab is-on" type="button" data-tab="about" role="tab">Описание</button>
+        <button class="tab" type="button" data-tab="fabric" role="tab">Состав</button>
+        <button class="tab" type="button" data-tab="care" role="tab">Уход</button>
+        <button class="tab" type="button" data-tab="reviews" role="tab">
+          Отзывы (128)
+        </button>
+      </div>
+      <div class="tab-panel" data-panel="about">
+        <p data-product-text>
+          Элегантное пальто прямого кроя с классическим воротником. Подходит для повседневных и
+          деловых образов.
+        </p>
+        <ul>
+          <li>Прямой силуэт</li>
+          <li>Универсальная длина</li>
+          <li>Комфортная посадка</li>
+        </ul>
+      </div>
+      <div class="tab-panel" data-panel="fabric" hidden>
+        <p>Шерсть 70%, кашемир 20%, полиамид 10%. Подкладка — вискоза.</p>
+      </div>
+      <div class="tab-panel" data-panel="care" hidden>
+        <p>Рекомендуется химчистка. Не отбеливать, сушить на плечиках вдали от батареи.</p>
+      </div>
+      <div class="tab-panel" data-panel="reviews" hidden>
+        <div class="reviews">
+          <article class="review">
+            <header class="review__meta">
+              <strong>Мария</strong>
+              <span>Размер M</span>
+            </header>
+            <p>Село ровно по плечам, длина как на фото. Ношу и с платьем, и с джинсами.</p>
+          </article>
+          <article class="review">
+            <header class="review__meta">
+              <strong>Елена</strong>
+              <span>Размер S</span>
+            </header>
+            <p>Плотная, но не тяжёлая ткань. Цвет чернильный, спокойный.</p>
+          </article>
+          <article class="review">
+            <header class="review__meta">
+              <strong>Анна</strong>
+              <span>Размер L</span>
+            </header>
+            <p>Хорошая посадка, воротник держит форму. Пришло за четыре дня.</p>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <div id="footer"></div>
+
+    <div class="overlay" data-overlay data-close></div>
+    <div
+      class="modal"
+      data-modal="search"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="search-title"
+    >
+      <div class="modal__head">
+        <h2 id="search-title">Поиск</h2>
+        <button class="icon-btn" type="button" data-close aria-label="Закрыть">
+          <span class="icon" aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="modal__body">
+        <input
+          class="field"
+          type="search"
+          data-search-input
+          placeholder="Название или категория"
+          aria-label="Название или категория"
+        />
+        <div class="search-list" data-search-list></div>
+      </div>
+    </div>
+    <div
+      class="modal"
+      data-modal="city"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="city-title"
+    >
+      <div class="modal__head">
+        <h2 id="city-title">Город</h2>
+        <button class="icon-btn" type="button" data-close aria-label="Закрыть">
+          <span class="icon" aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="modal__body city-list">
+        <button type="button" data-city="Москва">Москва</button>
+        <button type="button" data-city="Санкт-Петербург">Санкт-Петербург</button>
+        <button type="button" data-city="Казань">Казань</button>
+        <button type="button" data-city="Екатеринбург">Екатеринбург</button>
+        <button type="button" data-city="Новосибирск">Новосибирск</button>
+      </div>
+    </div>
+    <div class="toast" data-toast role="status"></div>
+    <script type="module" src="js/main.js?v=33"></script>
+    <script src="js/header.js?v=4" defer></script>
+    <script src="js/footer.js?v=1" defer></script>
+  </body>
+</html>

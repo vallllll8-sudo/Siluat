@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Силуэт — интернет-магазин одежды</title>
+    <link rel="stylesheet" href="css/base.css?v=11" />
+    <link rel="stylesheet" href="css/footer.css?v=4" />
+    <link rel="stylesheet" href="css/home.css?v=5" />
+  </head>
+  <body>
+    <div id="header"></div>
+    <main>
+      <h1 class="sr">Силуэт — интернет-магазин одежды</h1>
+      <section class="container hero">
+        <div class="hero-slideshow">
+          <div class="slide active">
+            <picture>
+              <source media="(max-width: 980px)" srcset="images/layout/mobile.jpg" />
+              <img src="images/Glavnaya/banner_1.jpg" alt="Коллекция одежды Силуэт" />
+            </picture>
+          </div>
+
+          <div class="slide">
+            <img src="images/Glavnaya/banner_2.jpg" alt="Баннер 2" />
+          </div>
+
+          <button
+            id="prev"
+            class="hero-slide-arrow hero-slide-arrow--prev"
+            type="button"
+            aria-label="Предыдущий баннер"
+          >
+            &#10094;
+          </button>
+
+          <button
+            id="next"
+            class="hero-slide-arrow hero-slide-arrow--next"
+            type="button"
+            aria-label="Следующий баннер"
+          >
+            &#10095;
+          </button>
+        </div>
+      </section>
+      <section class="container section">
+        <h2 class="section__title">Популярные категории</h2>
+        <div class="cats">
+          <a class="cat-card" href="catalog.html?cat=outer"
+            ><img src="images/Glavnaya/category_1.jpg" alt="" /><span
+              >Верхняя одежда</span
+            ></a
+          >
+          <a class="cat-card" href="catalog.html?cat=knit"
+            ><img src="images/Glavnaya/category_2.jpg" alt="" /><span
+              >Трикотаж</span
+            ></a
+          >
+          <a class="cat-card" href="catalog.html?cat=dresses"
+            ><img src="images/Glavnaya/category_3.jpg" alt="" /><span
+              >Платья</span
+            ></a
+          >
+          <a class="cat-card" href="catalog.html?cat=accessories"
+            ><img src="images/Glavnaya/category_4.jpg" alt="" /><span
+              >Аксессуары</span
+            ></a
+          >
+          <a class="cat-card" href="catalog.html?cat=shirts"
+            ><img src="images/Glavnaya/category_5.jpg" alt="" /><span
+              >Рубашки</span
+            ></a
+          >
+          <a class="cat-card" href="catalog.html?cat=pants"
+            ><img src="images/Glavnaya/category_6.jpg" alt="" /><span
+              >Брюки</span
+            ></a
+          >
+        </div>
+      </section>
+      <section class="container banner">
+        <h2>Конструктор образа</h2>
+        <p>Подберите идеальный образ по вашим предпочтениям</p>
+        <a class="btn" href="constructor.html">перейти</a>
+      </section>
+      <section class="container section">
+        <h2 class="section__title">Новинки</h2>
+        <div class="tiles">
+          <a class="tile" href="product.html?id=blazer"
+            ><img
+              src="images/Glavnaya/news_1.jpg"
+              alt="Жакет приталенный"
+            /><span class="tile-name">Жакет приталенный</span
+            ><span class="tile-price">8 490 ₽</span></a
+          >
+          <a class="tile" href="product.html?id=sweater"
+            ><img src="images/Glavnaya/news_2.jpg" alt="Свитер базовый" /><span
+              class="tile-name"
+              >Свитер базовый</span
+            ><span class="tile-price">3 490 ₽</span></a
+          >
+          <a class="tile" href="product.html?id=shirt"
+            ><img
+              src="images/Glavnaya/news_3.jpg"
+              alt="Рубашка классическая"
+            /><span class="tile-name">Рубашка классическая</span
+            ><span class="tile-price">2 990 ₽</span></a
+          >
+          <a class="tile hide-mobile" href="product.html?id=pants"
+            ><img src="images/Glavnaya/news_4.jpg" alt="Брюки широкие" /><span
+              class="tile-name"
+              >Брюки широкие</span
+            ><span class="tile-price">4 690 ₽</span></a
+          >
+          <a class="tile" href="product.html?id=bag"
+            ><img src="images/product_card/bag.jpg" alt="Сумка небольшая" /><span
+              class="tile-name"
+              >Сумка небольшая</span
+            ><span class="tile-price">1 990 ₽</span></a
+          >
+        </div>
+      </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <div class="overlay" data-overlay data-close></div>
+    <div
+      class="modal"
+      data-modal="search"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="search-title"
+    >
+      <div class="modal__head">
+        <h2 id="search-title">Поиск</h2>
+        <button class="icon-btn" type="button" data-close aria-label="Закрыть">
+          <span class="icon" aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="modal__body">
+        <input
+          class="field"
+          type="search"
+          data-search-input
+          placeholder="Название или категория"
+          aria-label="Название или категория"
+        />
+        <div class="search-list" data-search-list></div>
+      </div>
+    </div>
+    <div
+      class="modal"
+      data-modal="city"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="city-title"
+    >
+      <div class="modal__head">
+        <h2 id="city-title">Город</h2>
+        <button class="icon-btn" type="button" data-close aria-label="Закрыть">
+          <span class="icon" aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="modal__body city-list">
+        <button type="button" data-city="Москва">Москва</button>
+        <button type="button" data-city="Санкт-Петербург">
+          Санкт-Петербург
+        </button>
+        <button type="button" data-city="Казань">Казань</button>
+        <button type="button" data-city="Екатеринбург">Екатеринбург</button>
+        <button type="button" data-city="Новосибирск">Новосибирск</button>
+      </div>
+    </div>
+    <div class="toast" data-toast role="status"></div>
+    <script type="module" src="js/main.js?v=33"></script>
+    <script src="js/header.js?v=4" defer></script>
+    <script src="js/footer.js?v=1" defer></script>
+    <script type="module" src="js/banner.js"></script>
+  </body>
+</html>
